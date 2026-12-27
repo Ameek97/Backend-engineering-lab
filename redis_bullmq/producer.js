@@ -9,7 +9,9 @@ const taskQueue = new Queue("task-queue", {connection: {host: "localhost",
 
 // a function that adds job to que ()
 const producejob = async ()=>{
-      const result = await taskQueue.add("process-task", {name:"ameek"});}
+      console.log(" producing job");
+      const result = await taskQueue.add("process-task", {name:"ameek"});
+      console.log(`job added with id ${result.id}`);}
 
 
 producejob();
