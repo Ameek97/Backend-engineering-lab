@@ -1,0 +1,1 @@
+// connects to the redis and adds job to the que 
